@@ -1,0 +1,146 @@
+{
+  "summary": {
+    "total_domains": 3,
+    "succeeded": 3,
+    "partial": 0,
+    "failed": 0,
+    "total_input_tokens": 23436,
+    "total_output_tokens": 920,
+    "total_estimated_cost_usd": 0.002711
+  },
+  "results": [
+    {
+      "domain": "postman.com",
+      "status": "success",
+      "company_overview": "Postman is a comprehensive API platform that simplifies each step of the API lifecycle, from development to production and governance. Its core product enables developers and coding agents to build, test, mock, and secure APIs quickly and accurately.",
+      "target_audience_icp": "Developers, engineering teams, and coding agents building, testing, and scaling APIs and backend software.",
+      "contact_points": [
+        "accommodations@postman.com",
+        "info-jp@postman.com",
+        "info@postman.com"
+      ],
+      "key_leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO / Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/abhinavasthana"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "CTO / Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/ankit-sobti"
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Product Architect / Co-Founder",
+          "linkedin_url": "https://in.linkedin.com/in/abhijitkane"
+        }
+      ],
+      "data_confidence_score": 1.0,
+      "pages_crawled": [
+        "https://postman.com",
+        "https://postman.com/company/careers",
+        "https://postman.com/pricing",
+        "https://postman.com/company/about-postman",
+        "https://postman.com/company/contact-us",
+        "https://postman.com/company/press-media"
+      ],
+      "raw_html_bytes": 2864813,
+      "cleaned_markdown_chars": 30374,
+      "token_reduction_pct": 98.9,
+      "token_usage": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 8274,
+        "output_tokens": 375,
+        "total_tokens": 8649,
+        "estimated_cost_usd": 0.000977
+      },
+      "elapsed_seconds": 24.84,
+      "errors": [],
+      "evidence_notes": "All information was successfully extracted from the crawled pages, including the homepage, pricing, careers, about, contact-us, and press-media sections. Leadership names, roles, verified LinkedIn URLs, and support/contact emails were fully available."
+    },
+    {
+      "domain": "supabase.com",
+      "status": "success",
+      "company_overview": "Supabase is an open-source Postgres development platform that provides backend tools including a relational database, authentication, instant APIs, edge functions, storage, and vector embeddings. Its core product empowers developers and organizations to build production-grade applications and scale from prototypes to enterprise workloads.",
+      "target_audience_icp": "Developers, engineering teams, and enterprise innovation groups building full-stack applications, modern web products, and AI-driven solutions.",
+      "contact_points": [
+        "abuse@supabase.com",
+        "help-events@supabase.com",
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "security@supabase.com"
+      ],
+      "key_leadership": [
+        {
+          "name": "Tracy Lane",
+          "role": "General Counsel / Grievance Officer",
+          "linkedin_url": null
+        }
+      ],
+      "data_confidence_score": 0.85,
+      "pages_crawled": [
+        "https://supabase.com",
+        "https://supabase.com/contact-us",
+        "https://supabase.com/solutions/innovation-teams",
+        "https://supabase.com/company",
+        "https://supabase.com/contact/sales",
+        "https://supabase.com/pricing"
+      ],
+      "raw_html_bytes": 2335773,
+      "cleaned_markdown_chars": 32656,
+      "token_reduction_pct": 98.6,
+      "token_usage": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 8910,
+        "output_tokens": 292,
+        "total_tokens": 9202,
+        "estimated_cost_usd": 0.001008
+      },
+      "elapsed_seconds": 36.65,
+      "errors": [],
+      "evidence_notes": "Extracted from Supabase homepage, contact, innovation-teams, company, contact-sales, and pricing pages. Specific executive names like Paul Copplestone or Ant Wilson appeared in podcast titles on the company page, but Tracy Lane was the only formally designated officer explicitly named with a title in the contact text."
+    },
+    {
+      "domain": "vapi.ai",
+      "status": "success",
+      "company_overview": "Vapi provides a developer platform to build, test, and deploy advanced conversational voice AI agents in minutes. Its core product offers orchestration, real-time monitoring, telephony integrations, and enterprise-grade configurability for voice workflows.",
+      "target_audience_icp": "Developers and engineering teams building backend applications, customer support systems, and scalable voice AI agents.",
+      "contact_points": [],
+      "key_leadership": [
+        {
+          "name": "Jeff Liu",
+          "role": "SVP of Engineering",
+          "linkedin_url": null
+        },
+        {
+          "name": "Jayson Noland",
+          "role": "CFO",
+          "linkedin_url": null
+        }
+      ],
+      "data_confidence_score": 0.85,
+      "pages_crawled": [
+        "https://vapi.ai",
+        "https://vapi.ai/customers",
+        "https://vapi.ai/sales",
+        "https://vapi.ai/pricing",
+        "https://vapi.ai/careers",
+        "https://vapi.ai/blog"
+      ],
+      "raw_html_bytes": 6858114,
+      "cleaned_markdown_chars": 21395,
+      "token_reduction_pct": 99.7,
+      "token_usage": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 6252,
+        "output_tokens": 253,
+        "total_tokens": 6505,
+        "estimated_cost_usd": 0.000726
+      },
+      "elapsed_seconds": 25.29,
+      "errors": [],
+      "evidence_notes": "Data extracted from vapi.ai, including customers, pricing, sales, careers, and blog pages. Specific named executives (Jeff Liu, Jayson Noland) were found via the blog page; no explicit public contact email or individual LinkedIn URLs for executives were present in the crawled text."
+    }
+  ]
+}
